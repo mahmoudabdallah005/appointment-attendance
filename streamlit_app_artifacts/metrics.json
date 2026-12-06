@@ -1,0 +1,20 @@
+{
+  "threshold": 0.55,
+  "accuracy": 0.6575453077337161,
+  "precision": 0.32741088389764217,
+  "recall": 0.6446644664466447,
+  "f1": 0.4342670816659256,
+  "roc_auc": 0.7180216021264041,
+  "confusion_matrix": [
+    [
+      11728,
+      6019
+    ],
+    [
+      1615,
+      2930
+    ]
+  ],
+  "split": "GroupShuffleSplit by PatientId",
+  "rows_after_cleaning": 110526
+}
